@@ -8,6 +8,15 @@ header {
         padding: 1.25rem 1.562rem;
         border-bottom: 2px solid #f3f3f3;
 
+        & #logo {
+
+            & a {
+                text-decoration: none;
+                color: #000;
+                font-weight: 800;
+            }
+        }
+
         & ul {
             display: flex;
             list-style: none;
