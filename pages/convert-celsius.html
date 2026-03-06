@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conversor de Celsius para Kelvin</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+        rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="../styles/index.css">
+</head>
+
+<body>
+    <header>
+        <nav class="nav-info">
+            <div id="logo"><a href="../index.html">
+                <img src="../assets/LOGO.png" alt="logo">
+            </a></div>
+
+            <ul id="links">
+                <li class="link"><a href="imc.html">Cálculo IMC</a></li>
+                <li class="link"><a href="./convert-km.html">Coversor KM - Milha</a></li>
+                <li class="link"><a href="./convert-megabyte.html">Conversor Megabyte - Megabit</a></li>
+                <li class="link"><a href="./convert-celsius.html">Conversor Celsius - Kelvin</a></li>
+            </ul>
+
+            <!-- <div id="login">
+                <button></button>
+                <button></button>
+            </div> -->
+        </nav>
+    </header>
+
+    <main>
+        <div class="title">
+            <h1>Conversor de Celsius para Kelvin</h1>
+            <p>espaço para digitar sobre</p>
+        </div>
+
+        <form>
+            <div class="input-wrapper">
+                <label for="celsius">Celsius</label>
+                <input type="text" id="celsius" name="celsius" placeholder="°C">
+            </div>
+
+            <div class="input-wrapper">
+                <label for="kelvin">Kelvin</label>
+                <input type="text" id="kelvin" name="kelvin" placeholder="K">
+            </div>
+
+            <div class="buttons">
+                <button id="calcCelsius">Calcular</button>
+
+                <button type="reset" id="reset">Limpar</button>
+            </div>
+
+            <div class="results">
+                <p class="result" id="numberResult"></p>
+                <p class="result" id="descriptionResult"></p>
+            </div>
+        </form>
+    </main>
+
+    <footer>
+        <div class="content1">
+
+            <div class="logo-content">
+
+                <div class="footer-logo">
+                    <img src="../assets/LOGO.png" alt="logo">
+                    <span>Toledo</span>
+                </div>
+
+                <p class="logo-txt">Transformando ideias em experiências digitais. Conecte-se comigo <br> para
+                    acompanhar novos projetos e
+                    insights diários.</p>
+            </div>
+
+            <div class="terms">
+                <a href="#">Política de Privacidade</a>
+                <a href="#">Termos de Serviço</a>
+                <a href="#">Cookies</a>
+            </div>
+        </div>
+
+        <div class="content2">
+            <small>&copy; 2026. Desenvolvido por <a href="https://www.instagram.com/_joaoeduuardoo/">Toledo</a></small>
+        </div>
+    </footer>
+
+    <script src="../scripts/convert-celsius.js"></script>
+</body>
+
+</html>

@@ -22,14 +22,14 @@ form.onsubmit = (event) => {
     event.preventDefault()
 
     const valorMbytes = parseFloat(inputMbytes.value.replace(',', '.'))
-    const valorMbit = parseFloat(inputMbytes.value.replace(',', '.'))
+    const valorMbit = parseFloat(inputMbit.value.replace(',', '.'))
 
     if (!inputMbytes.disabled && !isNaN(valorMbytes)) {
         const resultado = (valorMbytes * numberForCalc).toFixed(2)
-        inputMbit.value = resultado
+        inputMbit.value = resultado + " Mb"
     } else if (!inputMbit.disabled && !isNaN(valorMbit)) {
         const resultado = (valorMbit / numberForCalc).toFixed(2)
-        inputMbytes.value = resultado
+        inputMbytes.value = resultado + " MB"
     } else {
         alert("Por favor, insira um número válido")
     }

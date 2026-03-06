@@ -5,15 +5,18 @@ header {
     & .nav-info {
         display: flex;
         justify-content: space-between;
-        padding: 1.25rem 1.562rem;
+        align-items: center;
+        padding: 1.25rem 3.562rem;
         border-bottom: 2px solid #f3f3f3;
 
         & #logo {
+            width: 45px;
+            height: 45px;
 
-            & a {
-                text-decoration: none;
-                color: #000;
-                font-weight: 800;
+            & img {
+                width: 100%;
+                object-fit: cover;
+                aspect-ratio: 1/1;
             }
         }
 
@@ -62,13 +65,14 @@ header {
 
         & h1 {
             font-family: "Instrument Serif", serif;
-            font-size: 60px;
+            font-size: 65px;
             margin-top: 6.25rem;
-            font-weight: 300;
+            font-weight: 500;
         }
 
         & p {
             text-align: center;
+            margin-top: .5rem;
         }
     }
 }

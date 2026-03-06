@@ -1,5 +1,68 @@
 footer {
     background-color: #000;
-    height: 100px;
-    margin-top: 100px;
+    padding: 50px;
+    color: #fff;
+
+    & .content1 {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        border-bottom: 1px solid #f3f3f3;
+        padding-bottom: 50px;
+
+        & .footer-logo {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+
+            & img {
+                width: 30px;
+                height: 30px;
+                object-fit: cover;
+                aspect-ratio: 1/1;
+                border-radius: 10px;
+            }
+
+            & span {
+                font-family: "Montserrat", sans-serif;
+                font-size: 18px;
+                font-weight: 700;
+            }
+        }
+
+        .logo-txt {
+            font-family: "Montserrat", sans-serif;
+            font-size: 14px;
+            margin-top: 10px;
+            line-height: 1.5;
+        }
+
+        & .terms {
+            display: flex;
+            align-items: center;
+            gap: 30px;
+
+            & a {
+                color: #fff;
+                font-family: "Montserrat", sans-serif;
+                font-size: 15px;
+            }
+        }
+    }
+
+    .content2 {
+        display: flex;
+        justify-content: flex-end;
+        align-items: center;
+        margin-top: 50px;
+
+        & small {
+            font-family: "Montserrat", sans-serif;
+
+            & a {
+                color: #fff;
+                text-decoration: none;
+            }
+        }
+    }
 }
