@@ -6,7 +6,6 @@ footer {
     & .content1 {
         display: flex;
         justify-content: space-between;
-        align-items: center;
         border-bottom: 1px solid #f3f3f3;
         padding-bottom: 50px;
 
@@ -30,22 +29,20 @@ footer {
             }
         }
 
-        .logo-txt {
+        & .logo-txt {
             font-family: "Montserrat", sans-serif;
             font-size: 14px;
             margin-top: 10px;
             line-height: 1.5;
         }
 
-        & .terms {
+        & .contacts {
+            margin-top: 30px;
             display: flex;
-            align-items: center;
-            gap: 30px;
-
-            & a {
-                color: #fff;
-                font-family: "Montserrat", sans-serif;
-                font-size: 15px;
+            gap: 20px;
+            
+            & img {
+                width: 18px;
             }
         }
     }
@@ -53,8 +50,7 @@ footer {
     .content2 {
         display: flex;
         justify-content: flex-end;
-        align-items: center;
-        margin-top: 50px;
+        align-items: last baseline;
 
         & small {
             font-family: "Montserrat", sans-serif;
